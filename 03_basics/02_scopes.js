@@ -47,3 +47,18 @@ if (true){
 
 //console.log(username);  here it is outside of its 1st if scope
 
+//---------------------EXTRA----------------------------
+
+console.log(addOne(5))
+function addOne(num){
+    return num + 1;
+}
+
+
+
+const addTwo = function addTwo(num){
+    return num + 1;
+
+}//here variable is holding the function
+
+addTwo(5) //here we cannot access the function before declaration

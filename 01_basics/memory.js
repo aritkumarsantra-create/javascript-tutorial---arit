@@ -15,7 +15,7 @@ let user1 = {
     upiID:"aritkumar@ybl"
 }
 
-let user2 = user1 // here 'user2' varable gets the original  value (memory address) of 'user1' variable.
+let user2 = user1 // here 'user2' variable gets the original  value (memory address) of 'user1' variable.
 
 user2.email = "anikkumarxyz.com" //For accessing variable inside the object use '.' after varaiable .
 

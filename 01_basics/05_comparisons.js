@@ -16,7 +16,7 @@ console.log(null == 0 );
 console.log(null >= 0); 
 
 /*
-Relatioanl Operator : > , < , >= , <= this are the operation which forces non numeric value (null) to convert it in Zero .
+Relational Operator : > , < , >= , <= this are the operation which forces non numeric value (null) to convert it in Zero .
 Equality Operator : == , here it doesn't convert and keeps the value in it's original state . 
 */
 
